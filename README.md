@@ -160,6 +160,10 @@ int main (){
 - SocioUnido - Access Control <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> - Group project. [🔗 Link](https://github.com/TrabajoProfesional-AGGZ/control-de-accesos)
 - SocioUnido - Application <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> - Group project. [🔗 Link](https://github.com/TrabajoProfesional-AGGZ/aplicacion)
 
+### Data science and machine learning:
+
+- Data Science - LEGO clustering, Airbnb price regression, hotel booking cancellation & Amazon review sentiment analysis <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" /> - Group project. [🔗 Link](https://github.com/FelipeAscencio/TA047R-2C2026-GRUPO4)
+
 ### Distributed Systems and Concurrency:
 
 - CoffeeShopAnalysis <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" /> - Group project. [🔗 Link](https://github.com/fiuba-distribuidos-grupo9/CoffeeShopAnalysis)
