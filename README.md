@@ -3,6 +3,7 @@
 # Hi, I'm Felipe Santino Ascencio 👋
 
 **Informatics Engineer & Teaching Assistant @ UBA** · **Presales & Business Development Engineer @ ISP Group**
+
 📍 Buenos Aires, Argentina · 🏃 Runner · ⚡ Electromechanical technician
 
 <a href="mailto:felipesantinoascencio@gmail.com">
